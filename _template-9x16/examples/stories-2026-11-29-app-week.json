@@ -1,0 +1,6 @@
+[
+ {"file":"sun-story-new-1.png","theme":"black",
+  "html":"<div class=\"counter\">1 / 2</div><div style=\"padding-top:70px\"><div class=\"kicker\">New in the app this week</div><div class=\"h2\" style=\"margin-top:26px;font-size:76px\">Introduction<br>to Savings</div><div class=\"body\" style=\"color:#d6dde3;font-size:36px;line-height:1.7\">Why save, and what comes first<br>Savings goals<br>Compound interest<br>Opportunity cost<br>Investing basics</div><div class=\"cta\">From Monday 30 November</div></div>"},
+ {"file":"sun-story-new-2.png","theme":"white",
+  "html":"<div class=\"counter\">2 / 2</div><div style=\"padding-top:70px\"><div class=\"kicker\">Also new this week</div><div class=\"h2\" style=\"margin-top:26px;font-size:76px\">Introduction<br>to Debt</div><div class=\"body\" style=\"font-size:36px;line-height:1.7\">Credit score<br>Credit cards<br>Buy now pay later<br>Mortgages<br>Personal loans<br>Financing a car</div><div class=\"cta\" style=\"color:var(--blue)\">Free · no account needed · link in bio</div><div class=\"small\">General information only, not financial advice.</div></div>"}
+]
