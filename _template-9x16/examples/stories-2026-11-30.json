@@ -1,0 +1,17 @@
+[
+ {
+  "file": "sun-story-1.png",
+  "theme": "black",
+  "html": "<div class=\"counter\">1 / 3</div><div style=\"padding-top:80px\"><div class=\"kicker\">Business owners</div><div class=\"h2\" style=\"margin-top:26px;font-size:68px\">Running a business,<br>or helping run<br>your partner's?</div><div class=\"body\" style=\"color:#d6dde3;font-size:36px\">Do your household bills have their own account, separate from the business?</div></div>"
+ },
+ {
+  "file": "sun-story-2.png",
+  "theme": "white",
+  "html": "<div class=\"counter\">2 / 3</div><div style=\"padding-top:80px\"><div class=\"kicker\">A simple start</div><div class=\"h2\" style=\"margin-top:26px;font-size:76px\">List what<br>comes in.</div><div class=\"body\" style=\"font-size:33px\">In My Budget, add every regular source of money, like wages, Centrelink or what you draw from the business. It shows what each works out to per pay.</div></div>"
+ },
+ {
+  "file": "sun-story-3.png",
+  "theme": "black",
+  "html": "<div class=\"counter\">3 / 3</div><div style=\"padding-top:100px\"><div class=\"kicker\">Your turn</div><div class=\"h2\" style=\"margin-top:26px;font-size:72px\">What money<br>question comes<br>up most in<br>your business?</div><div class=\"small\">General information only, not financial advice.</div></div>"
+ }
+]

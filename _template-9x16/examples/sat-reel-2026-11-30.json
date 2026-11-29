@@ -1,0 +1,130 @@
+{
+ "duration": 26,
+ "scenes": [
+  {
+   "start": 0,
+   "end": 4,
+   "theme": "white",
+   "items": [
+    {
+     "html": "<div class=\"h2\">Starting over<br>on your own?</div>",
+     "at": -1,
+     "style": "top:110px"
+    },
+    {
+     "html": "<div class=\"h2 blue\" style=\"font-size:66px\">Your credit score<br>isn\u2019t a judgement<br>of you.</div>",
+     "at": 1.0,
+     "style": "top:340px"
+    }
+   ]
+  },
+  {
+   "start": 4,
+   "end": 10,
+   "theme": "white",
+   "items": [
+    {
+     "html": "<div class=\"kicker\">What helps your score</div>",
+     "at": 0.0,
+     "style": "top:100px"
+    },
+    {
+     "html": "<div style=\"display:flex;gap:22px;align-items:flex-start\"><span style=\"flex:none;width:56px;height:56px;border-radius:50%;background:#2E8B57;color:#fff;font:700 34px/56px Poppins;text-align:center\">\u2713</span><span style=\"font:400 36px/1.4 Poppins;color:#0B1218;padding-top:4px\">Paying bills and repayments on time</span></div>",
+     "at": 0.6,
+     "style": "top:190px"
+    },
+    {
+     "html": "<div style=\"display:flex;gap:22px;align-items:flex-start\"><span style=\"flex:none;width:56px;height:56px;border-radius:50%;background:#2E8B57;color:#fff;font:700 34px/56px Poppins;text-align:center\">\u2713</span><span style=\"font:400 36px/1.4 Poppins;color:#0B1218;padding-top:4px\">Applying for credit only when you need it</span></div>",
+     "at": 1.8,
+     "style": "top:360px"
+    },
+    {
+     "html": "<div style=\"display:flex;gap:22px;align-items:flex-start\"><span style=\"flex:none;width:56px;height:56px;border-radius:50%;background:#2E8B57;color:#fff;font:700 34px/56px Poppins;text-align:center\">\u2713</span><span style=\"font:400 36px/1.4 Poppins;color:#0B1218;padding-top:4px\">Keeping credit limits to what you need</span></div>",
+     "at": 3.0,
+     "style": "top:530px"
+    }
+   ]
+  },
+  {
+   "start": 10,
+   "end": 15,
+   "theme": "black",
+   "items": [
+    {
+     "html": "<div class=\"h2\" style=\"font-size:70px\">Check your<br>credit report<br>free, every<br>three months.</div>",
+     "at": 0.1,
+     "style": "top:110px"
+    },
+    {
+     "html": "<div class=\"h2 blue\" style=\"font-size:58px\">Something wrong?<br>Fixing it is<br>free too.</div>",
+     "at": 1.6,
+     "style": "top:500px"
+    }
+   ]
+  },
+  {
+   "start": 15,
+   "end": 22,
+   "theme": "white",
+   "items": [
+    {
+     "html": "<div class=\"kicker\">New in the app</div>",
+     "at": 0.0,
+     "style": "top:90px"
+    },
+    {
+     "html": "<div class=\"h2\" style=\"font-size:72px\">Introduction<br>to Debt</div>",
+     "at": 0.2,
+     "style": "top:140px"
+    },
+    {
+     "html": "<div style=\"font:400 38px Poppins;color:#0B1218;border-left:6px solid #1B7DB5;padding:4px 0 4px 22px\">Credit score</div>",
+     "at": 1.0,
+     "style": "top:330px"
+    },
+    {
+     "html": "<div style=\"font:400 38px Poppins;color:#0B1218;border-left:6px solid #1B7DB5;padding:4px 0 4px 22px\">Credit cards</div>",
+     "at": 1.45,
+     "style": "top:402px"
+    },
+    {
+     "html": "<div style=\"font:400 38px Poppins;color:#0B1218;border-left:6px solid #1B7DB5;padding:4px 0 4px 22px\">Buy now pay later</div>",
+     "at": 1.9,
+     "style": "top:474px"
+    },
+    {
+     "html": "<div style=\"font:400 38px Poppins;color:#0B1218;border-left:6px solid #1B7DB5;padding:4px 0 4px 22px\">Mortgages</div>",
+     "at": 2.35,
+     "style": "top:546px"
+    },
+    {
+     "html": "<div style=\"font:400 38px Poppins;color:#0B1218;border-left:6px solid #1B7DB5;padding:4px 0 4px 22px\">Personal loans</div>",
+     "at": 2.8,
+     "style": "top:618px"
+    },
+    {
+     "html": "<div style=\"font:400 38px Poppins;color:#0B1218;border-left:6px solid #1B7DB5;padding:4px 0 4px 22px\">Financing a car</div>",
+     "at": 3.25,
+     "style": "top:690px"
+    }
+   ]
+  },
+  {
+   "start": 22,
+   "end": 26,
+   "theme": "black",
+   "items": [
+    {
+     "html": "<div class=\"h2\">Free.<br>No account<br>needed.</div>",
+     "at": 0.1,
+     "style": "top:120px"
+    },
+    {
+     "html": "<div class=\"cta\">Link in bio</div><div class=\"small\" style=\"margin-top:18px\">General information only, not financial advice.</div>",
+     "at": 0.7,
+     "style": "top:500px"
+    }
+   ]
+  }
+ ]
+}

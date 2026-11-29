@@ -1,0 +1,110 @@
+{
+ "duration": 26,
+ "scenes": [
+  {
+   "start": 0,
+   "end": 4,
+   "theme": "black",
+   "items": [
+    {
+     "html": "<div class=\"h2\">Just moved out?</div>",
+     "at": -1,
+     "style": "top:110px"
+    },
+    {
+     "html": "<div class=\"h2 blue\" style=\"font-size:72px\">Meet the closest<br>thing money has<br>to magic.</div>",
+     "at": 0.9,
+     "style": "top:260px"
+    }
+   ]
+  },
+  {
+   "start": 4,
+   "end": 9,
+   "theme": "white",
+   "items": [
+    {
+     "html": "<div class=\"h2 blue\">Compound<br>interest</div>",
+     "at": 0.1,
+     "style": "top:120px"
+    },
+    {
+     "html": "<div class=\"h2\" style=\"font-size:72px\">is interest on<br>your interest.</div>",
+     "at": 1.2,
+     "style": "top:360px"
+    }
+   ]
+  },
+  {
+   "start": 9,
+   "end": 17,
+   "theme": "white",
+   "items": [
+    {
+     "html": "<div class=\"kicker\">Example only</div>",
+     "at": 0.0,
+     "style": "top:50px"
+    },
+    {
+     "html": "<div class=\"h2\" style=\"font-size:70px\">$1,000 at 5%<br>a year</div>",
+     "at": 0.2,
+     "style": "top:100px"
+    },
+    {
+     "html": "<div style=\"display:flex;justify-content:space-between;align-items:center;border:2px solid #d9dee3;border-radius:14px;background:#fff;padding:18px 26px\"><span style=\"font:400 30px Poppins;color:#5b6670\">After 1 year</span><span style=\"font:400 50px Marcellus;color:#1B7DB5\">$1,050</span></div>",
+     "at": 1.2,
+     "style": "top:320px"
+    },
+    {
+     "html": "<div style=\"display:flex;justify-content:space-between;align-items:center;border:2px solid #d9dee3;border-radius:14px;background:#fff;padding:18px 26px\"><span style=\"font:400 30px Poppins;color:#5b6670\">After 10 years</span><span style=\"font:400 50px Marcellus;color:#1B7DB5\">$1,629</span></div>",
+     "at": 2.2,
+     "style": "top:430px"
+    },
+    {
+     "html": "<div style=\"display:flex;justify-content:space-between;align-items:center;border:2px solid #d9dee3;border-radius:14px;background:#fff;padding:18px 26px\"><span style=\"font:400 30px Poppins;color:#5b6670\">After 30 years</span><span style=\"font:400 50px Marcellus;color:#1B7DB5\">$4,322</span></div>",
+     "at": 3.2,
+     "style": "top:540px"
+    },
+    {
+     "html": "<div class=\"body\" style=\"font-size:32px;margin-top:0;line-height:1.45\">Without adding a single extra dollar. <span style=\"color:#5b6670\">Real rates go up and down.</span></div>",
+     "at": 4.4,
+     "style": "top:670px;right:80px"
+    }
+   ]
+  },
+  {
+   "start": 17,
+   "end": 22,
+   "theme": "black",
+   "items": [
+    {
+     "html": "<div class=\"h2\">Small amounts<br>still count.</div>",
+     "at": 0.1,
+     "style": "top:120px"
+    },
+    {
+     "html": "<div class=\"h2 blue\" style=\"font-size:62px\">Start with what<br>feels comfortable.<br>Grow it as<br>life changes.</div>",
+     "at": 1.3,
+     "style": "top:380px"
+    }
+   ]
+  },
+  {
+   "start": 22,
+   "end": 26,
+   "theme": "black",
+   "items": [
+    {
+     "html": "<div class=\"h2\" style=\"font-size:76px\">Learn it in<br>Introduction<br>to Savings.</div>",
+     "at": 0.1,
+     "style": "top:120px"
+    },
+    {
+     "html": "<div class=\"cta\">Free lessons \u00b7 link in bio</div><div class=\"small\" style=\"margin-top:18px\">General information only, not financial advice.</div>",
+     "at": 0.7,
+     "style": "top:500px"
+    }
+   ]
+  }
+ ]
+}
