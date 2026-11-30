@@ -1,0 +1,14 @@
+# Pollard feed template (Instagram/Facebook carousels and cards, 1080x1350)
+
+Black header with logo and blue rule at the top edge, blue footer (website, tagline, phone) at the bottom edge,
+horse watermark; white teaching slides, black cover and closing slides. Matches the posts from 16 Nov 2026 on.
+
+Slide labels (30 Nov 2026, Sarah): the label at the top of each teaching slide (e.g. "1 · Your emergency fund")
+must be big and noticeable so it's read first. Use the `pill` class: solid blue tab, bold white 46px text.
+Don't go back to small pale labels.
+
+Use:
+1. Fetch the fonts into ../_template-9x16/ (see its README: npm pack @fontsource/poppins @fontsource/marcellus).
+2. `python3 render_feed.py spec.json outdir` (see examples/; classes: counter, swipe, pill, kicker, h1, h2, sub,
+   body, small, cta, rows/row, quote, rule, qsub, attr).
+3. Look at every slide before sending.

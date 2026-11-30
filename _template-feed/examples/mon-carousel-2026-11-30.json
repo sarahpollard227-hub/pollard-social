@@ -1,0 +1,37 @@
+[
+ {
+  "file": "mon-carousel-01.png",
+  "theme": "black",
+  "html": "<div class=\"counter\">1 / 7</div><div style=\"padding-top:150px\"><div class=\"kicker\">For the mums</div><div class=\"h1\" style=\"margin-top:30px\">What to save<br>for first.</div><div class=\"sub\">And why it's okay if now<br>isn't the right time.</div></div><div class=\"swipe\">Swipe \u2192</div>"
+ },
+ {
+  "file": "mon-carousel-02-v2.png",
+  "theme": "white",
+  "html": "<div class=\"counter\">2 / 7</div><div style=\"padding-top:124px\"><span class=\"pill\">First things first</span><div class=\"h2\" style=\"margin-top:36px\">Nothing left over?<br>That's okay.</div><div class=\"body\">With little ones and childcare costs, it can be really hard to have anything left, however well you budget. Sometimes the real win is knowing every bill coming up is covered. <b style=\"font-weight:600;color:#1B7DB5\">That is success.</b></div></div><div class=\"swipe\">Swipe \u2192</div>"
+ },
+ {
+  "file": "mon-carousel-03-v2.png",
+  "theme": "white",
+  "html": "<div class=\"counter\">3 / 7</div><div style=\"padding-top:110px\"><span class=\"pill\">1 \u00b7 Your emergency fund</span><div class=\"h2\" style=\"margin-top:34px\">Always first.</div><div class=\"body\" style=\"margin-top:18px;font-size:34px\">So a car repair never wipes out your savings.</div><div class=\"rows\"><div class=\"row\" style=\"padding:12px 24px;margin-bottom:12px\"><span class=\"l\">Start</span><span class=\"r\">Any amount</span></div><div class=\"row\" style=\"padding:12px 24px;margin-bottom:12px\"><span class=\"l\">First goal</span><span class=\"r\">$1,000</span></div><div class=\"row\" style=\"padding:12px 24px;margin-bottom:12px\"><span class=\"l\">Next goal</span><span class=\"r\">$2,000</span></div><div class=\"row\" style=\"padding:12px 24px;margin-bottom:12px\"><span class=\"l\">Long term (optional)</span><span class=\"r\">3 months of bills<br>+ rent or mortgage</span></div></div><div class=\"body\" style=\"font-size:30px;margin-top:4px;color:#5b6670\">No rush on the big one.</div></div><div class=\"swipe\">Swipe \u2192</div>"
+ },
+ {
+  "file": "mon-carousel-04-v2.png",
+  "theme": "white",
+  "html": "<div class=\"counter\">4 / 7</div><div style=\"padding-top:124px\"><span class=\"pill\">2 \u00b7 Debt and savings</span><div class=\"h2\" style=\"margin-top:36px\">Share what's left.</div><div class=\"body\">Once your emergency fund is in place, split what's left. I find 60/40 works: with $100 spare each pay, <b style=\"font-weight:600\">$60 goes to debt (for me, that\u2019s my mortgage) and $40 to savings.</b> Some prefer 70/30. Choose the split that feels right for you.</div></div><div class=\"swipe\">Swipe \u2192</div>"
+ },
+ {
+  "file": "mon-carousel-05-v2.png",
+  "theme": "white",
+  "html": "<div class=\"counter\">5 / 7</div><div style=\"padding-top:124px\"><span class=\"pill\">3 \u00b7 Your goals</span><div class=\"h2\" style=\"margin-top:36px\">Then the things<br>you want.</div><div class=\"body\">With your emergency fund building and your debt going down, save for the things you want, short-term and long-term. A holiday you saved for yourself feels even better.</div></div><div class=\"swipe\">Swipe \u2192</div>"
+ },
+ {
+  "file": "mon-carousel-06-v2.png",
+  "theme": "white",
+  "html": "<div class=\"counter\">6 / 7</div><div style=\"padding-top:124px\"><span class=\"pill\">Tip</span><div class=\"h2\" style=\"margin-top:36px\">Plan for<br>the surprises.</div><div class=\"body\">Think about what keeps catching you out: school costs, car maintenance, gifts. Add an amount for each one to your Bills Account. Then they're not unexpected anymore.</div></div><div class=\"swipe\">Swipe \u2192</div>"
+ },
+ {
+  "file": "mon-carousel-07.png",
+  "theme": "black",
+  "html": "<div class=\"counter\">7 / 7</div><div style=\"padding-top:140px\"><div class=\"kicker\">New in the app</div><div class=\"h1\" style=\"margin-top:30px;font-size:96px\">Introduction<br>to Savings</div><div class=\"body\" style=\"color:#d6dde3\">Why save \u00b7 savings goals \u00b7 compound interest \u00b7 opportunity cost \u00b7 investing basics</div><div class=\"cta\">Free \u00b7 no account needed \u00b7 link in bio</div><div class=\"small\">General information only, not financial advice.</div></div>"
+ }
+]
