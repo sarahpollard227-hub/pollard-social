@@ -1,0 +1,103 @@
+{
+ "duration": 27,
+ "scenes": [
+  {
+   "start": 0,
+   "end": 4,
+   "theme": "white",
+   "items": [
+    {
+     "html": "<div class=\"h2\" style=\"font-size:70px\">Heading into<br>retirement?</div>",
+     "at": -1,
+     "style": "top:110px"
+    },
+    {
+     "html": "<div class=\"h2 blue\" style=\"font-size:66px\">Give every<br>saved dollar<br>a job.</div>",
+     "at": 0.9,
+     "style": "top:360px"
+    }
+   ]
+  },
+  {
+   "start": 4,
+   "end": 14,
+   "theme": "white",
+   "items": [
+    {
+     "html": "<div class=\"kicker\">Four small steps</div>",
+     "at": 0.0,
+     "style": "top:60px"
+    },
+    {
+     "html": "<div style=\"display:flex;gap:24px;align-items:flex-start\"><span style=\"flex:none;width:64px;height:64px;border-radius:50%;background:#1B7DB5;color:#fff;font:600 34px/64px Poppins;text-align:center\">1</span><span style=\"font:400 36px/1.4 Poppins;color:#0B1218;padding-top:6px\">List what you\u2019d like to save for, big and small.</span></div>",
+     "at": 0.5,
+     "style": "top:140px"
+    },
+    {
+     "html": "<div style=\"display:flex;gap:24px;align-items:flex-start\"><span style=\"flex:none;width:64px;height:64px;border-radius:50%;background:#1B7DB5;color:#fff;font:600 34px/64px Poppins;text-align:center\">2</span><span style=\"font:400 36px/1.4 Poppins;color:#0B1218;padding-top:6px\">Sort them: within about a year, or further away.</span></div>",
+     "at": 2.6,
+     "style": "top:320px"
+    },
+    {
+     "html": "<div style=\"display:flex;gap:24px;align-items:flex-start\"><span style=\"flex:none;width:64px;height:64px;border-radius:50%;background:#1B7DB5;color:#fff;font:600 34px/64px Poppins;text-align:center\">3</span><span style=\"font:400 36px/1.4 Poppins;color:#0B1218;padding-top:6px\">Put a number on each one.</span></div>",
+     "at": 4.7,
+     "style": "top:500px"
+    },
+    {
+     "html": "<div style=\"display:flex;gap:24px;align-items:flex-start\"><span style=\"flex:none;width:64px;height:64px;border-radius:50%;background:#1B7DB5;color:#fff;font:600 34px/64px Poppins;text-align:center\">4</span><span style=\"font:400 36px/1.4 Poppins;color:#0B1218;padding-top:6px\">Start from what you can comfortably put aside.</span></div>",
+     "at": 6.8,
+     "style": "top:630px"
+    }
+   ]
+  },
+  {
+   "start": 14,
+   "end": 21,
+   "theme": "black",
+   "items": [
+    {
+     "html": "<div class=\"kicker\">Example only</div>",
+     "at": 0.0,
+     "style": "top:60px"
+    },
+    {
+     "html": "<div class=\"h2\" style=\"font-size:58px\">$1,800 to visit<br>family who live<br>far away</div>",
+     "at": 0.2,
+     "style": "top:110px"
+    },
+    {
+     "html": "<div class=\"body\" style=\"font-size:38px;line-height:1.5;color:#d6dde3\">$60 a fortnight<br>= 30 fortnights,<br>about 14 months.</div>",
+     "at": 1.6,
+     "style": "top:360px"
+    },
+    {
+     "html": "<div class=\"h2 blue\" style=\"font-size:50px\">Taking a little longer<br>is still getting there.</div>",
+     "at": 3.4,
+     "style": "top:640px"
+    }
+   ]
+  },
+  {
+   "start": 21,
+   "end": 27,
+   "theme": "white",
+   "items": [
+    {
+     "html": "<div class=\"h2\" style=\"font-size:64px\">Name the account<br>after the goal.</div>",
+     "at": 0.1,
+     "style": "top:100px"
+    },
+    {
+     "html": "<div class=\"body\" style=\"font-size:34px;line-height:1.5\">Seeing it every time you open your banking app is surprisingly motivating.</div>",
+     "at": 1.0,
+     "style": "top:300px"
+    },
+    {
+     "html": "<div class=\"cta\" style=\"color:#1B7DB5\">Introduction to Savings \u00b7 free \u00b7 link in bio</div><div class=\"small\" style=\"margin-top:18px\">General information only, not financial advice.</div>",
+     "at": 2.0,
+     "style": "top:560px"
+    }
+   ]
+  }
+ ]
+}

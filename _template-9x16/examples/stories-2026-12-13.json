@@ -1,0 +1,12 @@
+[
+ {
+  "file": "sun-story-1.png",
+  "theme": "black",
+  "html": "<div class=\"counter\">1 / 2</div><div style=\"padding-top:70px\"><div class=\"kicker\">For business owners</div><div class=\"body\" style=\"color:#d6dde3;font-size:38px;line-height:1.45;margin-top:22px\">Running a business, or helping with your partner\u2019s?</div><div class=\"h2\" style=\"margin-top:34px;font-size:74px\">An email asks<br>you to change<br>bank details?</div><div class=\"body\" style=\"color:#d6dde3;font-size:38px;line-height:1.55;margin-top:34px\">Check by phone first, using a number you already know. Scammers sometimes pretend to be an employee or employer to redirect pay.</div><div class=\"cta\" style=\"margin-top:44px\">One small habit for the week ahead</div></div>"
+ },
+ {
+  "file": "sun-story-2.png",
+  "theme": "white",
+  "html": "<div class=\"counter\">2 / 2</div><div style=\"padding-top:70px\"><div class=\"kicker\">Keep your banking safe</div><div class=\"h2\" style=\"margin-top:30px;font-size:74px\">Two more<br>simple rules</div><div class=\"body\" style=\"font-size:40px;line-height:1.55;margin-top:44px;border-left:6px solid #1B7DB5;padding-left:24px\">Never share your banking password or the codes your bank texts you.</div><div class=\"body\" style=\"font-size:40px;line-height:1.55;margin-top:36px;border-left:6px solid #1B7DB5;padding-left:24px\">Your bank will never ask for your password by email, text or phone.</div><div class=\"cta\" style=\"color:var(--blue);margin-top:50px\">From Starting a job \u00b7 free app \u00b7 link in bio</div><div class=\"small\">General information only, not financial advice.</div></div>"
+ }
+]
