@@ -1,0 +1,56 @@
+{
+ "duration": 16,
+ "scenes": [
+  {
+   "start": 0,
+   "end": 4.5,
+   "theme": "black",
+   "items": [
+    {
+     "html": "<div class=\"h2\" style=\"font-size:70px\">Mortgage and<br>little ones?</div>",
+     "at": -1,
+     "style": "top:110px"
+    },
+    {
+     "html": "<div class=\"h2 blue\" style=\"font-size:64px\">Paying fortnightly<br>can take years<br>off it.</div>",
+     "at": 0.9,
+     "style": "top:380px"
+    }
+   ]
+  },
+  {
+   "start": 4.5,
+   "end": 10.5,
+   "theme": "white",
+   "items": [
+    {
+     "html": "<div class=\"h2\" style=\"font-size:64px\">But only if it\u2019s<br>half your monthly<br>repayment.</div>",
+     "at": 0.1,
+     "style": "top:110px"
+    },
+    {
+     "html": "<div class=\"h2 blue\" style=\"font-size:52px\">Monthly \u00d7 12 \u00f7 26<br>saves nothing.</div>",
+     "at": 2.0,
+     "style": "top:460px"
+    }
+   ]
+  },
+  {
+   "start": 10.5,
+   "end": 16,
+   "theme": "black",
+   "items": [
+    {
+     "html": "<div class=\"h2\" style=\"font-size:62px\">How much it<br>can save? It\u2019s in<br>the Mortgages<br>lesson.</div>",
+     "at": 0.1,
+     "style": "top:100px"
+    },
+    {
+     "html": "<div class=\"cta\">Free \u00b7 link in bio</div><div class=\"small\" style=\"margin-top:22px\">Struggling with repayments? National Debt Helpline 1800 007 007</div><div class=\"small\" style=\"margin-top:12px\">General information only, not financial advice.</div>",
+     "at": 0.8,
+     "style": "top:540px"
+    }
+   ]
+  }
+ ]
+}
