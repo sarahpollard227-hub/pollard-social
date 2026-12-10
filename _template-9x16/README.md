@@ -21,3 +21,8 @@ Use:
    The content area is narrower than before, so headings wrap more: break lines by hand and leave room between items.
 4. Check: `python3 check_overlays.py frame.png out.png "label"` draws the Reels viewer's overlays (red) on a frame
    and crops the sides as a tall phone does. Run it on a frame from every scene and look at it before sending.
+
+Clean look (10 Dec 2026, Sarah): no header or footer banners, no logo, website, phone number or horse watermark.
+The content area is now x 130-880, y 300-1450 (still inside the safe zone: nothing in y 0-250 or 1470-1920, nothing
+important right of x 860 below y 1050). Without the banners, start content around y 450-500 (item top ~150-200) so
+it sits in the middle of the screen. sat-reel-2026-12-07-v3.json and stories-2026-12-13-v3.json are the first examples.

@@ -12,3 +12,7 @@ Use:
 2. `python3 render_feed.py spec.json outdir` (see examples/; classes: counter, swipe, pill, kicker, h1, h2, sub,
    body, small, cta, rows/row, quote, rule, qsub, attr).
 3. Look at every slide before sending.
+
+Clean look (10 Dec 2026, Sarah): no header or footer banners, no logo, website, phone number or horse watermark, and no
+"Sarah Pollard · CFO..." attribution line on quote cards. The posts are already on her page. The content area is now
+x 90-990, y 90-1260. Examples dated before 10 Dec were made with the old banners.
