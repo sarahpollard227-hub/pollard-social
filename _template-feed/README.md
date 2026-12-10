@@ -16,3 +16,7 @@ Use:
 Clean look (10 Dec 2026, Sarah): no header or footer banners, no logo, website, phone number or horse watermark, and no
 "Sarah Pollard · CFO..." attribution line on quote cards. The posts are already on her page. The content area is now
 x 90-990, y 90-1260. Examples dated before 10 Dec were made with the old banners.
+
+One background per post (10 Dec 2026, Sarah): use ONE theme for every slide of a post, not alternating black and white.
+New theme "soft" (soft blue #E4F1F9, ink text, blue headings, darker blue #166A9B for small blue text) is the default from
+10 Dec. The page counter ("1 / 4") and "Swipe" are hidden by the template: Instagram shows its own dots, so don't add them.

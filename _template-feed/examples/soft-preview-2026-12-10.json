@@ -1,0 +1,27 @@
+[
+ {
+  "file": "soft-mon-carousel-01.png",
+  "theme": "soft",
+  "html": "<div class=\"counter\">1 / 4</div><div style=\"padding-top:260px\"><div class=\"kicker\">Just started your first job?</div><div class=\"h1\" style=\"margin-top:30px\">The one number<br>on your payslip<br>that matters.</div></div><div class=\"swipe\">Swipe \u2192</div>"
+ },
+ {
+  "file": "soft-mon-carousel-02.png",
+  "theme": "soft",
+  "html": "<div class=\"counter\">2 / 4</div><div style=\"padding-top:260px\"><span class=\"pill\">The tip</span><div class=\"h2\" style=\"margin-top:40px\">Budget with<br>your net pay.</div><div class=\"body\">It's what actually lands in your bank account, after tax. <b style=\"font-weight:600;color:#1B7DB5\">That's the number your budget runs on.</b></div></div><div class=\"swipe\">Swipe \u2192</div>"
+ },
+ {
+  "file": "soft-mon-carousel-03.png",
+  "theme": "soft",
+  "html": "<div class=\"counter\">3 / 4</div><div style=\"padding-top:260px\"><span class=\"pill\">Each payday</span><div class=\"h2\" style=\"margin-top:40px\">Does it match<br>your bank?</div><div class=\"body\">A quick check each payday. If something looks wrong, talk to payroll. Most mistakes are simple to fix.</div></div><div class=\"swipe\">Swipe \u2192</div>"
+ },
+ {
+  "file": "soft-mon-carousel-04.png",
+  "theme": "soft",
+  "html": "<div class=\"counter\">4 / 4</div><div style=\"padding-top:250px\"><div class=\"kicker\">New in the app</div><div class=\"h1\" style=\"margin-top:30px;font-size:96px\">Starting<br>a job</div><div class=\"body\" style=\"color:#0B1218\">The rest of your payslip, line by line: tax, super, annual leave and more.</div><div class=\"cta\">Free \u00b7 no account needed \u00b7 link in bio</div><div class=\"small\">General information only, not financial advice.</div></div>"
+ },
+ {
+  "file": "soft-thu-card.png",
+  "theme": "soft",
+  "html": "<div style=\"padding-top:240px\"><div class=\"rule\"></div><div class=\"quote\">\u201cYou don\u2019t have to get it perfect. You just have to keep going.\u201d</div><div class=\"qsub\">One small step this week is enough.</div></div>"
+ }
+]

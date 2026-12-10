@@ -26,3 +26,6 @@ Clean look (10 Dec 2026, Sarah): no header or footer banners, no logo, website, 
 The content area is now x 130-880, y 300-1450 (still inside the safe zone: nothing in y 0-250 or 1470-1920, nothing
 important right of x 860 below y 1050). Without the banners, start content around y 450-500 (item top ~150-200) so
 it sits in the middle of the screen. sat-reel-2026-12-07-v3.json and stories-2026-12-13-v3.json are the first examples.
+
+One background per post (10 Dec 2026): theme "soft" (soft blue #E4F1F9) is the default for Stories and Reels, the same
+theme for every scene; the page counter is hidden. Don't use inline light-grey text colours (#d6dde3) on soft: use ink.
