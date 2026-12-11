@@ -1,0 +1,11 @@
+{"duration": 16, "scenes": [
+ {"start": 0, "end": 4.5, "theme": "soft", "items": [
+  {"html": "<div class=\"h2\" style=\"font-size:70px\">Starting your<br>first job?</div>", "at": -1, "style": "top:280px"},
+  {"html": "<div class=\"h2 blue\" style=\"font-size:70px\">Your TFN<br>is free.</div>", "at": 0.9, "style": "top:530px"}]},
+ {"start": 4.5, "end": 10.5, "theme": "soft", "items": [
+  {"html": "<div class=\"h2\" style=\"font-size:60px\">Without one, your<br>employer takes<br>more tax.</div>", "at": 0.1, "style": "top:260px"},
+  {"html": "<div class=\"h2 blue\" style=\"font-size:60px\">And never pay<br>a website<br>to apply.</div>", "at": 2.0, "style": "top:560px"}]},
+ {"start": 10.5, "end": 16, "theme": "soft", "items": [
+  {"html": "<div class=\"h2\" style=\"font-size:60px\">How to apply,<br>and keep it safe,<br>is in the<br>free app.</div>", "at": 0.1, "style": "top:270px"},
+  {"html": "<div class=\"cta\">Starting a job · link in bio</div><div class=\"small\" style=\"margin-top:18px\">General information only, not financial advice.</div>", "at": 0.8, "style": "top:710px"}]}
+]}

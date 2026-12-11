@@ -1,0 +1,10 @@
+[
+ {"file": "mon-carousel-01.png", "theme": "soft",
+  "html": "<div style=\"padding-top:270px\"><div class=\"kicker\">Juggling money with little ones?</div><div class=\"h1\" style=\"margin-top:30px\">Spend on<br>purpose,<br>not less.</div></div>"},
+ {"file": "mon-carousel-02.png", "theme": "soft",
+  "html": "<div style=\"padding-top:260px\"><span class=\"pill\">The tip</span><div class=\"h2\" style=\"margin-top:40px\">Try a 48-hour<br>pause.</div><div class=\"body\" style=\"color:#0B1218\">For a bigger buy that isn't in your budget. Still want it after two days, and it fits your goals? <b style=\"font-weight:600;color:#1B7DB5\">Go for it, and enjoy it.</b></div></div>"},
+ {"file": "mon-carousel-03.png", "theme": "soft",
+  "html": "<div style=\"padding-top:260px\"><span class=\"pill\">Good news</span><div class=\"h2\" style=\"margin-top:40px\">Your spending<br>money is<br>guilt-free.</div><div class=\"body\" style=\"color:#0B1218\">Your budget has already made the trade-offs for you.</div></div>"},
+ {"file": "mon-carousel-04.png", "theme": "soft",
+  "html": "<div style=\"padding-top:250px\"><div class=\"kicker\">Introduction to Savings</div><div class=\"h1\" style=\"margin-top:30px;font-size:96px\">Opportunity<br>cost</div><div class=\"body\" style=\"color:#0B1218\">See what you're really choosing between, and try thinking in hours, not just dollars.</div><div class=\"cta\">Free · no account needed · link in bio</div><div class=\"small\">General information only, not financial advice.</div></div>"}
+]
