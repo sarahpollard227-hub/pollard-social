@@ -1,0 +1,22 @@
+[
+ {
+  "file": "mon-carousel-01.png",
+  "theme": "soft",
+  "html": "<div style=\"padding-top:270px\"><div class=\"kicker\">Heading into retirement?</div><div class=\"h1\" style=\"margin-top:30px\">Find all your<br>super in<br>one place.</div></div>"
+ },
+ {
+  "file": "mon-carousel-02.png",
+  "theme": "soft",
+  "html": "<div style=\"padding-top:260px\"><span class=\"pill\">The tip</span><div class=\"h2\" style=\"margin-top:40px\">Log in to<br>myGov.</div><div class=\"body\" style=\"color:#0B1218\">You can see all your super accounts there, side by side.</div></div>"
+ },
+ {
+  "file": "mon-carousel-03.png",
+  "theme": "soft",
+  "html": "<div style=\"padding-top:260px\"><span class=\"pill\">Why it helps</span><div class=\"h2\" style=\"margin-top:40px\">Every fund<br>charges fees.</div><div class=\"body\" style=\"color:#0B1218\">Having several accounts can quietly eat into your savings. <b style=\"font-weight:600;color:#166A9B\">Knowing what you have is a great first step.</b></div></div>"
+ },
+ {
+  "file": "mon-carousel-04.png",
+  "theme": "soft",
+  "html": "<div style=\"padding-top:250px\"><div class=\"kicker\">Starting a job</div><div class=\"h1\" style=\"margin-top:30px;font-size:96px\">The Super<br>lesson</div><div class=\"body\" style=\"color:#0B1218\">For every stage of working life: what to look at when comparing funds, and how to check your super is being paid.</div><div class=\"cta\">Free · no account needed · link in bio</div><div class=\"small\">General information only, not financial advice.</div></div>"
+ }
+]

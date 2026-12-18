@@ -1,0 +1,56 @@
+{
+ "duration": 17,
+ "scenes": [
+  {
+   "start": 0,
+   "end": 4.5,
+   "theme": "soft",
+   "items": [
+    {
+     "html": "<div class=\"h2\" style=\"font-size:66px\">Going back to<br>work after time<br>with the kids?</div>",
+     "at": -1,
+     "style": "top:240px"
+    },
+    {
+     "html": "<div class=\"h2 blue\" style=\"font-size:66px\">There’s nothing<br>to apologise for.</div>",
+     "at": 0.9,
+     "style": "top:570px"
+    }
+   ]
+  },
+  {
+   "start": 4.5,
+   "end": 12,
+   "theme": "soft",
+   "items": [
+    {
+     "html": "<div class=\"h2\" style=\"font-size:58px\">If you’re asked about<br>your break, keep it<br>short and confident.</div>",
+     "at": 0.1,
+     "style": "top:200px"
+    },
+    {
+     "html": "<div style=\"background:#fff;border-left:8px solid #1B7DB5;border-radius:24px;padding:34px 38px;font:500 38px/1.45 Poppins;color:#0B1218\">“I took a few years out to raise my children, and I’m really looking forward to getting back to work.”</div>",
+     "at": 1.5,
+     "style": "top:510px"
+    }
+   ]
+  },
+  {
+   "start": 12,
+   "end": 17,
+   "theme": "soft",
+   "items": [
+    {
+     "html": "<div class=\"h2\" style=\"font-size:62px\">More interview<br>tips are in the<br>free app.</div>",
+     "at": 0.1,
+     "style": "top:270px"
+    },
+    {
+     "html": "<div class=\"cta\">Starting a job · link in bio</div><div class=\"small\" style=\"margin-top:18px\">General information only, not financial advice.</div>",
+     "at": 0.8,
+     "style": "top:620px"
+    }
+   ]
+  }
+ ]
+}
