@@ -1,0 +1,7 @@
+[
+ {
+  "file": "mon-card.png",
+  "theme": "soft",
+  "html": "<div style=\"padding-top:200px\"><div class=\"kicker\">Heading into retirement?</div><div class=\"h1\" style=\"margin-top:30px;font-size:96px\">Find all your<br>super in<br>one place.</div><span class=\"pill\" style=\"margin-top:50px;display:inline-block\">The tip</span><div class=\"body\" style=\"color:#0B1218;margin-top:30px\">Log in to myGov to see every super account in your name. Every fund charges fees, so <b style=\"font-weight:600;color:#166A9B\">knowing what you have is a great first step.</b></div><div class=\"cta\">More in Starting a job: free app · link in bio</div><div class=\"small\">General information only, not financial advice.</div></div>"
+ }
+]
