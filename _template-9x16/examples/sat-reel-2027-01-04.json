@@ -1,0 +1,56 @@
+{
+ "duration": 10,
+ "scenes": [
+  {
+   "start": 0,
+   "end": 3,
+   "theme": "soft",
+   "items": [
+    {
+     "html": "<div class=\"h2\" style=\"font-size:70px\">Heading into<br>retirement?</div>",
+     "at": -1,
+     "style": "top:280px"
+    },
+    {
+     "html": "<div class=\"h2 blue\" style=\"font-size:66px\">This one’s<br>for you.</div>",
+     "at": 0.5,
+     "style": "top:540px"
+    }
+   ]
+  },
+  {
+   "start": 3,
+   "end": 7.5,
+   "theme": "soft",
+   "items": [
+    {
+     "html": "<div class=\"h2\" style=\"font-size:64px;line-height:1.25\">“Financial<br>confidence isn’t<br>about being good<br>with numbers.”</div>",
+     "at": 0,
+     "style": "top:230px"
+    },
+    {
+     "html": "<div class=\"h2 blue\" style=\"font-size:56px\">It’s about taking<br>control, one step<br>at a time.</div>",
+     "at": 1.4,
+     "style": "top:660px"
+    }
+   ]
+  },
+  {
+   "start": 7.5,
+   "end": 10,
+   "theme": "soft",
+   "items": [
+    {
+     "html": "<div class=\"h2\" style=\"font-size:60px\">Your first step<br>is in the<br>free app.</div>",
+     "at": 0,
+     "style": "top:270px"
+    },
+    {
+     "html": "<div class=\"cta\">No account needed · link in bio</div><div class=\"small\" style=\"margin-top:18px\">General information only, not financial advice.</div>",
+     "at": 0.4,
+     "style": "top:620px"
+    }
+   ]
+  }
+ ]
+}
